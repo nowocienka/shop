@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sklep html/css/js</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="navigation">
+      <ul id="menu">
+        <li class="menu-item">SUITS</li>
+        <li class="menu-item">SHIRTS</li>
+        <li class="menu-item">PANTS</li>
+        <li class="menu-item">TURTLENECK</li>
+        <li class="menu-item">SHOES</li>
+        <li class="menu-item">BAGS</li>
+      </ul>
+    </nav>
+    <div id="slider">
+      <div class="sliderButtonPrevious">&lt</div>
+      <div class="sliderButtonNext">&gt</div>
+      <div class="wrapper">
+        <div class="wrapperItem" id="wrapperItemOne">
+          <div class="regularPrice">349</div>
+          <div class="newPrice">129</div>
+          <div class="productName">White Shirt</div>
+          <a >
+          <button class="buyButton">BUY</button>  
+          </a>
+          <img
+            class="wrapperProductImg"
+            src="./img/products/shirt/vecteezy_isolated-white-t-shirt-front_8847320_223.png"
+            alt
+          />
+          <a class="freeLicense" href="https://www.vecteezy.com/free-png/tshirt"
+            >Tshirt PNGs by Vecteezy</a
+          >
+        </div>
+        <div class="wrapperItem" id="wrapperItemTwo">
+          <div class="regularPrice">319</div>
+          <div class="newPrice">119</div>
+          <div class="productName">White Shirt</div>
+          <a  >
+          <button class="buyButton">BUY</button>  
+          </a>
+          <img
+            class="wrapperProductImg"
+            src="./img/products/shirt/vecteezy_isolated-white-t-shirt-front_8847320_223.png"
+            alt
+          />
+          <a class="freeLicense" href="https://www.vecteezy.com/free-png/tshirt"
+            >Tshirt PNGs by Vecteezy</a
+          >
+        </div>
+        <div class="wrapperItem" id="wrapperItemThree">
+          <div class="regularPrice">299</div>
+          <div class="newPrice">99</div>
+          <div class="productName">White Shirt</div>
+          <a  >
+          <button class="buyButton">BUY</button>  
+          </a>
+          <img
+            class="wrapperProductImg"
+            src="./img/products/shirt/vecteezy_isolated-white-t-shirt-front_8847320_223.png"
+            alt
+          />
+          <a class="freeLicense" href="https://www.vecteezy.com/free-png/tshirt"
+            >Tshirt PNGs by Vecteezy</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="iconContainer">
+      <div class="icon">
+        <a href="#contactUs"class="iconLink">
+        <img
+          class="iconImg"
+          src="./img/icons/vecteezy_telephone-and-mobile-phone-icon-calling-icon-transparent_19923706_526.png"
+        />
+          <h2>CONTACT US</h2>
+        </a>
+        <a class="iconLicenseLink" href="https://www.vecteezy.com/free-png/telephone-icon"
+          >Telephone Icon PNGs by Vecteezy</a
+        >
+      </div>
+      <div class="icon">
+        <a href="#findUs" class="iconLink">
+        <img
+          class="iconImg"
+          src="./img/icons/vecteezy_map-location-pin-icon_22187620_494.png"
+        />
+        <h2>FIND US</h2>
+        </a>
+        <a class="iconLicenseLink" href="https://www.vecteezy.com/free-png/map">Map PNGs by Vecteezy</a>
+      </div>
+      <div class="icon">
+        <a class="iconLink">
+        <img
+          class="iconImg"
+          src="./img/icons/vecteezy_credit-card-icon-sign-symbol-design_10157627_473.png"
+        />
+        <h2>GIFT CARD</h2>
+        </a>
+        <a class="iconLicenseLink" href="https://www.vecteezy.com/free-png/card"
+          >Card PNGs by Vecteezy</a
+        >
+      </div>
+      <div class="icon">
+        <a class="iconLink">
+        <img
+          class="iconImg"
+          src="./img/icons/vecteezy_undo-flat-color-outline-icon_12289518_609.png"
+        />
+        <h2>14 DAYS RETURN</h2>
+        </a>
+        <a class="iconLicenseLink" href="https://www.vecteezy.com/free-png/arrow"
+          >Arrow PNGs by Vecteezy</a
+        >
+      </div>
+    </div>
+    <div class="shopSection" id="shopSection">
+      <div class="filterSide">
+        <button class="accordion-first">.</button>
+        <button class="accordion">Suits</button>
+        <div class="panel" id="suitsPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="suitColor_1"
+              name="black"
+              value="black"
+            />
+            <label for="suitColor_1">black</label>
+            <br />
+            <input
+              type="checkbox"
+              id="suitColor_2"
+              name="white"
+              value="white"
+            />
+            <label for="suitColor_2">white</label>
+            <br />
+            <input type="checkbox" id="suitColor_3" name="grey" value="grey" />
+            <label for="suitColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="suitColor_4" name="red" value="red" />
+            <label for="suitColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="suitSize_S" name="S" value="S" />
+            <label for="suitSize_S">S</label>
+            <br />
+            <input type="checkbox" id="suitSize_M" name="M" value="M" />
+            <label for="suitSize_M">M</label>
+            <br />
+            <input type="checkbox" id="suitSize_L" name="L" value="L" />
+            <label for="suitSize_L">L</label>
+            <br />
+            <input type="checkbox" id="suitSize_XL" name="XL" value="XL" />
+            <label for="suitSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="suitBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="suitBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="suitBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="suitBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="suitBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="suitBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="suitBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="suitBrand_4">brand-4</label>
+          </div>
+        </div>
+        <button class="accordion">Shirts</button>
+        <div class="panel" id="shirtsPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="shirtColor_1"
+              name="black"
+              value="black"
+            />
+            <label for="shirtColor_1">black</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shirtColor_2"
+              name="white"
+              value="white"
+            />
+            <label for="shirtColor_2">white</label>
+            <br />
+            <input type="checkbox" id="shirtColor_3" name="grey" value="grey" />
+            <label for="shirtColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="shirtColor_4" name="red" value="red" />
+            <label for="shirtColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="shirtSize_S" name="S" value="S" />
+            <label for="shirtSize_S">S</label>
+            <br />
+            <input type="checkbox" id="shirtSize_M" name="M" value="M" />
+            <label for="shirtSize_M">M</label>
+            <br />
+            <input type="checkbox" id="shirtSize_L" name="L" value="L" />
+            <label for="shirtSize_L">L</label>
+            <br />
+            <input type="checkbox" id="shirtSize_XL" name="XL" value="XL" />
+            <label for="shirtSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="shirtBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="shirtBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shirtBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="shirtBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shirtBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="shirtBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shirtBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="shirtBrand_4">brand-4</label>
+          </div>
+        </div>
+        <button class="accordion">Pants</button>
+        <div class="panel" id="pantsPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="pantsColor_1"
+              name="black"
+              value="black"
+            />
+            <label for="pantsColor_1">black</label>
+            <br />
+            <input
+              type="checkbox"
+              id="pantsColor_2"
+              name="white"
+              value="white"
+            />
+            <label for="pantsColor_2">white</label>
+            <br />
+            <input type="checkbox" id="pantsColor_3" name="grey" value="grey" />
+            <label for="pantsColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="pantsColor_4" name="red" value="red" />
+            <label for="pantsColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="pantsSize_S" name="S" value="S" />
+            <label for="pantsSize_S">S</label>
+            <br />
+            <input type="checkbox" id="pantsSize_M" name="M" value="M" />
+            <label for="pantsSize_M">M</label>
+            <br />
+            <input type="checkbox" id="pantsSize_L" name="L" value="L" />
+            <label for="pantsSize_L">L</label>
+            <br />
+            <input type="checkbox" id="pantsSize_XL" name="XL" value="XL" />
+            <label for="pantsSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="pantsBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="pantsBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="pantsBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="pantsBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="pantsBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="pantsBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="pantsBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="pantsBrand_4">brand-4</label>
+          </div>
+        </div>
+        <button class="accordion">Turtleneck</button>
+        <div class="panel" id="tnPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="tnColor_1" name="black" value="black" />
+            <label for="tnColor_1">black</label>
+            <br />
+            <input type="checkbox" id="tnColor_2" name="white" value="white" />
+            <label for="tnColor_2">white</label>
+            <br />
+            <input type="checkbox" id="tnColor_3" name="grey" value="grey" />
+            <label for="tnColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="tnColor_4" name="red" value="red" />
+            <label for="tnColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="tnSize_S" name="S" value="S" />
+            <label for="tnSize_S">S</label>
+            <br />
+            <input type="checkbox" id="tnSize_M" name="M" value="M" />
+            <label for="tnSize_M">M</label>
+            <br />
+            <input type="checkbox" id="tnSize_L" name="L" value="L" />
+            <label for="tnSize_L">L</label>
+            <br />
+            <input type="checkbox" id="tnSize_XL" name="XL" value="XL" />
+            <label for="tnSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="tnBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="tnBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="tnBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="tnBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="tnBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="tnBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="tnBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="tnBrand_4">brand-4</label>
+          </div>
+        </div>
+        <button class="accordion">Shoes</button>
+        <div class="panel" id="shoesPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="shoesColor_1"
+              name="black"
+              value="black"
+            />
+            <label for="shoesColor_1">black</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shoesColor_2"
+              name="white"
+              value="white"
+            />
+            <label for="shoesColor_2">white</label>
+            <br />
+            <input type="checkbox" id="shoesColor_3" name="grey" value="grey" />
+            <label for="shoesColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="shoesColor_4" name="red" value="red" />
+            <label for="shoesColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="shoesSize_S" name="S" value="S" />
+            <label for="shoesSize_S">S</label>
+            <br />
+            <input type="checkbox" id="shoesSize_M" name="M" value="M" />
+            <label for="shoesSize_M">M</label>
+            <br />
+            <input type="checkbox" id="shoesSize_L" name="L" value="L" />
+            <label for="shoesSize_L">L</label>
+            <br />
+            <input type="checkbox" id="shoesSize_XL" name="XL" value="XL" />
+            <label for="shoesSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="shoesBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="shoesBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shoesBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="shoesBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shoesBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="shoesBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="shoesBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="shoesBrand_4">brand-4</label>
+          </div>
+        </div>
+        <button class="accordion">Bags</button>
+        <div class="panel" id="bagsPanel">
+          <button class="accordionFilter">Colors</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="bagsColor_1"
+              name="black"
+              value="black"
+            />
+            <label for="bagsColor_1">black</label>
+            <br />
+            <input
+              type="checkbox"
+              id="bagsColor_2"
+              name="white"
+              value="white"
+            />
+            <label for="bagsColor_2">white</label>
+            <br />
+            <input type="checkbox" id="bagsColor_3" name="grey" value="grey" />
+            <label for="bagsColor_3">grey</label>
+            <br />
+            <input type="checkbox" id="bagsColor_4" name="red" value="red" />
+            <label for="bagsColor_4">red</label>
+          </div>
+          <button class="accordionFilter">Sizes</button>
+          <div class="panelFilter">
+            <input type="checkbox" id="bagsSize_S" name="S" value="S" />
+            <label for="bagsSize_S">S</label>
+            <br />
+            <input type="checkbox" id="bagsSize_M" name="M" value="M" />
+            <label for="bagsSize_M">M</label>
+            <br />
+            <input type="checkbox" id="bagsSize_L" name="L" value="L" />
+            <label for="bagsSize_L">L</label>
+            <br />
+            <input type="checkbox" id="bagsSize_XL" name="XL" value="XL" />
+            <label for="bagsSize_XL">XL</label>
+          </div>
+          <button class="accordionFilter">Brands</button>
+          <div class="panelFilter">
+            <input
+              type="checkbox"
+              id="bagsBrand_1"
+              name="brand-1"
+              value="brand-1"
+            />
+            <label for="bagsBrand_1">brand-1</label>
+            <br />
+            <input
+              type="checkbox"
+              id="bagsBrand_2"
+              name="brand-2"
+              value="brand-2"
+            />
+            <label for="bagsBrand_2">brand-2</label>
+            <br />
+            <input
+              type="checkbox"
+              id="bagsBrand_3"
+              name="brand-3"
+              value="brand-3"
+            />
+            <label for="bagsBrand_3">brand-3</label>
+            <br />
+            <input
+              type="checkbox"
+              id="bagsBrand_4"
+              name="brand-4"
+              value="brand-4"
+            />
+            <label for="bagsBrand_4">brand-4</label>
+          </div>
+        </div>
+        <div>
+          <button class="accordionFilter">Sort products</button>
+          <div class="panelFilter" id="sortContainer">
+            <input type="checkbox" id="most_expensive" name="expensive" value="most expensive">
+            <label for="most_expensive">From most expensive</label><br/>
+            <input type="checkbox" id="cheapest" name="cheap" value="cheapest">
+            <label for="cheapest">From the cheapest</label>
+          </div>
+        </div>
+      </div>
+      <div class="shopSide" id="shopSide"></div>
+    </div>
+    <div class="gallery">
+      <div class="galleryItem">
+        <img src="./img/path.jpg" class="quoteImg" />
+        <blockquote class="quote"
+          cite="https://quotepark.com/pl/cytaty/1263741-antonio-machado-travelers-there-is-no-path-paths-are-made-by-wal/"
+        >
+          “Travelers, there is no path, paths are made by walking.”
+          <footer>
+            <a
+              href="https://quotepark.com/pl/cytaty/1263741-antonio-machado-travelers-there-is-no-path-paths-are-made-by-wal/"
+            >
+              -Antonio Machado, Kampos di Kastilia
+            </a>
+          </footer>
+        </blockquote>
+      </div>
+      <div class="galleryItem">
+        <blockquote class="quote"
+          cite="https://www.goodreads.com/author/quotes/947.William_Shakespeare"
+        >
+          “It is not in the stars to hold our destiny but in ourselves.”
+          <footer>
+            <a
+              href="“It is not in the stars to hold our destiny but in ourselves.”"
+            >
+              - William Shakespeare
+            </a>
+          </footer>
+        </blockquote class="quote">
+        <img src="./img/stars.jpg" class="quoteImg" />
+      </div>
+      <div class="galleryItem">
+        <img src="./img/sun.jpg" class="quoteImg"/>
+        <blockquote class="quote" cite="http://www.madre-cytaty.pl/prawda.html">
+          "Sobie prawdę rzecz - najwspanialsza prawda.""
+          <footer>
+            <a href="Sobie prawdę rzecz - najwspanialsza prawda.">
+              - Aleksander Fredro
+            </a>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+    <div id="contact-info" class="contactInfo">
+      <div class="map" id="findUs">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d958.96418879811!2d27.87200143467714!3d70.08189387251748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spl!2spl!4v1698172997198!5m2!1spl!2spl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="contactForm" id="contactUs">
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" name="name" id="name" placeholder="Enter your name" autocomplete="given-name">
+          <label for="surname">Surname:</label>
+          <input type="text" name="surname" id="surname" placeholder="Enter your surname" autocomplete="family-name">
+          <label for="email">E-mail:</label>
+          <input type="email" name="email" id="email" placeholder="Enter your e-mail" autocomplete="email">
+          <label for="message">Your message:</label>
+          <textarea name="message" id="message" placeholder="Please, enter your message..."></textarea>
+          <input type="submit" value="Submit">
+        </form>
+      </div>
+    </div>
+    <footer class="footer">
+        <p><a href="shadowDev.com">shadowDev.com</a></p>
+    </footer>
+    <script src="app.js"></script>
+    <script src="products.js"></script>
+    
+  </body>
+</html>
